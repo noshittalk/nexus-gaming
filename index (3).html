@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080912">
+<meta name="description" content="NEXUS GAMING — discover worlds, follow esports, join the community and level up.">
+<title>NEXUS GAMING | Enter the Afterlight</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+:root{--bg:#080912;--panel:#101321;--panel2:#171a2b;--line:#292d49;--text:#f5f5ff;--muted:#a4a8c2;--cyan:#5cf4ef;--violet:#a88cff;--pink:#f45ab5;--green:#b9ff82;--display:'Barlow Condensed',Impact,sans-serif;--body:'Space Grotesk',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);overflow-x:hidden}body:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 12% 8%,#123b4c55,transparent 34%),radial-gradient(ellipse at 88% 22%,#57205c44,transparent 32%),linear-gradient(180deg,#090b16,#080912 65%)}body:after{content:"";position:fixed;inset:0;z-index:20;pointer-events:none;opacity:.045;background:repeating-linear-gradient(0deg,transparent 0 3px,#c9faff 4px,transparent 5px);mix-blend-mode:screen}
+a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}button{cursor:pointer}.shell{width:min(1160px,92%);margin:auto}.topbar{position:sticky;top:0;z-index:50;background:#080912eF;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font:900 1.35rem var(--display);letter-spacing:3px;white-space:nowrap}.brand b{color:var(--cyan);text-shadow:0 0 20px #5cf4ef66}.brand span{color:#fff}.navlinks{display:flex;align-items:center;gap:22px;color:var(--muted);font-size:.82rem;font-weight:700}.navlinks a:hover{color:var(--cyan)}.navactions{display:flex;gap:9px;align-items:center}.pillbtn,.outline,.primary{border:1px solid var(--line);background:#111426;color:var(--text);padding:10px 14px;border-radius:5px;font-weight:700;font-size:.8rem}.primary{background:linear-gradient(100deg,var(--cyan),#9d9aff);border:0;color:#071015;box-shadow:0 0 22px #5cf4ef22}.primary:hover{filter:brightness(1.08);transform:translateY(-2px)}.outline:hover,.pillbtn:hover{border-color:var(--cyan);color:var(--cyan)}.menu{display:none}.hero{min-height:590px;display:grid;grid-template-columns:1.03fr .97fr;gap:26px;align-items:center;padding:66px 0 54px}.eyebrow{color:var(--cyan);font-size:.68rem;font-weight:700;letter-spacing:2.6px;text-transform:uppercase}.hero h1{font:900 clamp(4.1rem,8vw,7.6rem)/.82 var(--display);letter-spacing:-1px;text-transform:uppercase;margin:22px 0}.hero h1 span{display:block;background:linear-gradient(100deg,var(--cyan),#9c8dff 58%,var(--pink));color:transparent;background-clip:text}.hero p{color:#b6bad0;line-height:1.8;max-width:530px}.hero-actions{display:flex;gap:11px;flex-wrap:wrap;margin:26px 0}.hero-note{font-size:.68rem;color:#777e9c;letter-spacing:1.7px}.hero-art{height:420px;position:relative;isolation:isolate;overflow:hidden;border:1px solid #8277d455;background:linear-gradient(145deg,#20244a,#14172c 48%,#0c1824);clip-path:polygon(0 0,93% 0,100% 9%,100% 100%,8% 100%,0 91%);box-shadow:0 25px 80px #0009}.hero-art:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 68% 28%,#5cf4efaa,transparent 18%),radial-gradient(circle at 60% 36%,#a88cff55,transparent 37%),linear-gradient(180deg,transparent 35%,#080912 100%)}.city{position:absolute;bottom:0;left:0;right:0;height:66%;display:flex;align-items:end;gap:8px;padding:0 5%;background:linear-gradient(160deg,transparent 40%,#070a17 40%)}.tower{flex:1;min-width:20px;background:linear-gradient(180deg,#202b49,#10172a);border:1px solid #5cf4ef55;box-shadow:inset 0 0 20px #5cf4ef12;position:relative}.tower:after{content:"";position:absolute;inset:12px 8px;background:repeating-linear-gradient(0deg,transparent 0 18px,#5cf4ef99 19px 25px,transparent 26px 38px);opacity:.65}.tower:nth-child(1){height:48%}.tower:nth-child(2){height:75%}.tower:nth-child(3){height:57%}.tower:nth-child(4){height:94%}.tower:nth-child(5){height:64%}.tower:nth-child(6){height:83%}.tower:nth-child(7){height:50%}.moon{position:absolute;right:19%;top:13%;width:105px;height:105px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#d9ffff,#5cf4ef 35%,#9a8cff 72%,transparent 73%);filter:drop-shadow(0 0 35px #5cf4efaa);animation:float 6s ease-in-out infinite}.cross{position:absolute;right:10%;top:42%;width:70px;height:70px;border:1px solid var(--cyan);border-radius:50%;box-shadow:0 0 22px #5cf4ef66}.cross:before,.cross:after{content:"";position:absolute;background:var(--cyan)}.cross:before{width:94px;height:1px;left:-13px;top:34px}.cross:after{height:94px;width:1px;top:-13px;left:34px}.art-label{position:absolute;left:6%;bottom:7%;font-size:.68rem;letter-spacing:2px;color:var(--cyan)}.art-label strong{display:block;font:900 2.2rem var(--display);color:#fff;letter-spacing:1px}.art-chip{position:absolute;right:4%;top:7%;border:1px solid #a88cff88;background:#101326dd;padding:10px;color:#e4dcff;font-size:.65rem;letter-spacing:1.5px}
+.ticker{border-block:1px solid var(--line);overflow:hidden;background:#0d1020;padding:12px 0}.ticker div{width:max-content;white-space:nowrap;animation:marquee 28s linear infinite;color:#8d93b0;font:700 .8rem var(--display);letter-spacing:2px}.ticker b{color:var(--cyan);margin:0 26px}
+section{padding:76px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:25px}.section-head h2{font:800 clamp(2.5rem,5vw,4rem)/.9 var(--display);text-transform:uppercase;margin:10px 0 7px}.section-head p{margin:0;color:var(--muted);font-size:.88rem}.textlink{font-size:.78rem;color:var(--cyan);font-weight:700}.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}.search{flex:1;min-width:180px;background:#111426;border:1px solid var(--line);padding:12px;color:white;border-radius:5px;outline:none}.search:focus{border-color:var(--cyan)}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{background:#111426;border:1px solid var(--line);color:#adb2cd;border-radius:30px;padding:9px 14px;font-size:.73rem;font-weight:700}.filter.active,.filter:hover{background:var(--cyan);color:#071015;border-color:var(--cyan)}.games{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.game{background:linear-gradient(145deg,#171a2d,#0e1120);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:.25s}.game:hover{transform:translateY(-5px);border-color:#5cf4ef88;box-shadow:0 18px 40px #0008}.cover{height:175px;position:relative;overflow:hidden;display:grid;place-items:center}.cover:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,var(--glow),transparent 48%),linear-gradient(145deg,var(--tone),#090d19)}.cover svg{position:relative;width:100%;height:100%;z-index:1}.covertag{position:absolute;top:12px;left:12px;z-index:2;font-size:.62rem;letter-spacing:1.5px;color:white;background:#080912bb;padding:6px 8px;border:1px solid #ffffff22}.gameinfo{padding:15px}.gamerow{display:flex;justify-content:space-between;gap:8px;align-items:start}.gamerow h3{font-size:1rem;margin:0}.genre{font-size:.6rem;color:var(--cyan);letter-spacing:1px}.gameinfo p{color:var(--muted);font-size:.78rem;line-height:1.6;min-height:40px}.gamefoot{display:flex;justify-content:space-between;align-items:center;color:#737b9b;font-size:.63rem;letter-spacing:1px}.details{background:transparent;color:var(--cyan);border:0;font-weight:800;font-size:.72rem}.empty{display:none;color:var(--muted);padding:30px;text-align:center;border:1px dashed var(--line)}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature-card{background:linear-gradient(145deg,#171a2d,#0e1120);border:1px solid var(--line);border-radius:8px;padding:22px;min-height:190px;position:relative;overflow:hidden}.feature-card:after{content:attr(data-no);position:absolute;right:10px;bottom:-28px;font:900 8rem var(--display);color:#ffffff08}.feature-icon{font-size:1.5rem;color:var(--cyan)}.feature-card h3{font:800 1.6rem var(--display);letter-spacing:1px;margin:12px 0 6px}.feature-card p{color:var(--muted);font-size:.8rem;line-height:1.6;margin:0}.feature-card a{display:inline-block;color:var(--cyan);font-size:.72rem;font-weight:700;margin-top:15px}
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:18px}.panel{background:#101321;border:1px solid var(--line);border-radius:8px;padding:20px}.panel h3{font:800 1.7rem var(--display);margin:0 0 16px;letter-spacing:1px}.rowitem{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #252943}.rowitem:last-child{border:0}.rank{font:800 1.4rem var(--display);color:var(--cyan);width:28px}.avatar{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#5cf4ef,#a88cff);color:#071015;font-weight:900;flex:none}.rowmeta{flex:1;min-width:0}.rowmeta b{display:block;font-size:.82rem}.rowmeta small{color:var(--muted);font-size:.68rem}.score{font-weight:800;color:var(--cyan);font-size:.8rem}.tag{font-size:.6rem;color:var(--pink);border:1px solid #f45ab555;padding:5px 7px;border-radius:3px}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.news{border:1px solid var(--line);background:#101321;border-radius:8px;overflow:hidden}.newsart{height:125px;background:radial-gradient(circle at 65% 35%,#5cf4ef88,transparent 20%),linear-gradient(135deg,#20244c,#321c45,#0c1526);position:relative}.newsart:after{content:"NEXUS / TRANSMISSION";position:absolute;left:14px;bottom:13px;font:700 .8rem var(--display);letter-spacing:2px;color:#fff}.newsbody{padding:15px}.newsbody small{color:var(--cyan);font-size:.62rem;letter-spacing:1px}.newsbody h3{font-size:.92rem;line-height:1.4}.newsbody p{font-size:.75rem;color:var(--muted);line-height:1.6}
+.community{display:grid;grid-template-columns:1fr 1fr;gap:16px}.post{background:#101321;border:1px solid var(--line);border-radius:8px;padding:17px}.posthead{display:flex;align-items:center;gap:10px}.posthead b{font-size:.8rem}.posthead small{display:block;color:var(--muted);font-size:.65rem}.post p{font-size:.82rem;color:#c1c5dc;line-height:1.65}.postactions{display:flex;gap:9px}.like{background:transparent;border:1px solid var(--line);color:var(--muted);padding:7px 11px;border-radius:20px;font-size:.7rem}.like.liked{color:var(--pink);border-color:var(--pink)}
+.cta{border:1px solid #5cf4ef44;border-radius:10px;background:radial-gradient(ellipse at 85% 30%,#583c8b55,transparent 40%),linear-gradient(120deg,#101827,#15132a);padding:34px;display:flex;justify-content:space-between;align-items:center;gap:20px}.cta h2{font:900 clamp(2.4rem,5vw,4rem)/.9 var(--display);margin:10px 0}.cta p{color:var(--muted);max-width:570px;font-size:.85rem;line-height:1.7}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#777f9d;font-size:.68rem;letter-spacing:1px}.footerinner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footbrand{font:900 1.2rem var(--display);color:white;letter-spacing:2px}.footbrand b{color:var(--cyan)}
+.modalback{display:none;position:fixed;inset:0;background:#03040bdc;z-index:100;align-items:center;justify-content:center;padding:18px}.modalback.open{display:flex}.modal{width:min(460px,100%);background:#111526;border:1px solid #5cf4ef66;border-radius:10px;padding:23px;box-shadow:0 20px 80px #000}.modal h2{font:900 2rem var(--display);margin:8px 0}.modal p{color:var(--muted);font-size:.8rem;line-height:1.6}.field{width:100%;padding:12px;margin:6px 0 12px;background:#090d19;border:1px solid var(--line);border-radius:5px;color:white}.modalactions{display:flex;gap:9px;flex-wrap:wrap}.notice{font-size:.68rem;color:#f5c879!important;border-left:2px solid #f5c879;padding-left:9px}
+.toast{position:fixed;bottom:18px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#172239;border:1px solid #5cf4ef88;color:white;padding:11px 16px;border-radius:6px;font-size:.75rem;z-index:120;transition:.25s}.toast.show{opacity:1;transform:translate(-50%,0)}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}@keyframes marquee{to{transform:translateX(-50%)}}@keyframes pulse{50%{opacity:.4;box-shadow:0 0 3px var(--green)}}@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s,transform .65s}.reveal.visible{opacity:1;transform:none}
+
+/* NEXUS ARCADE: lightweight 2D games designed for phones and low-end devices */
+.arcade-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.arcade-card{background:linear-gradient(145deg,#171a2d,#0b1020);border:1px solid #343957;border-radius:8px;overflow:hidden}
+.arcade-art{height:132px;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 50%,#5cf4ef33,transparent 45%),linear-gradient(135deg,#171b3a,#090c18)}
+.arcade-art:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 5px,#5cf4ef0a 6px 7px)}
+.arcade-glyph{font:900 3.8rem var(--display);color:var(--cyan);text-shadow:0 0 24px #5cf4ef99;position:relative}
+.arcade-info{padding:15px}
+.arcade-info h3{font:800 1.3rem var(--display);margin:0 0 6px}
+.arcade-info p{font-size:.76rem;line-height:1.55;color:var(--muted);min-height:48px;margin:0 0 12px}
+.arcade-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;color:#8f96b5;font-size:.62rem;letter-spacing:1px}
+.play-now{width:100%;border:0;border-radius:4px;padding:11px;background:linear-gradient(100deg,var(--cyan),#a88cff);color:#071015;font-weight:900;font-size:.76rem}
+.arcade-modal{width:min(560px,100%);max-height:92vh;overflow:auto}
+.arcade-hud{display:flex;justify-content:space-between;gap:10px;align-items:center;color:var(--cyan);font-size:.75rem;font-weight:800;letter-spacing:1px;margin:10px 0}
+#arcadeCanvas{display:block;width:100%;height:auto;aspect-ratio:12/7;background:#080d1c;border:1px solid #38405e;border-radius:6px;touch-action:manipulation}
+.arcade-controls{display:flex;gap:10px;margin-top:12px}
+.arcade-controls button{flex:1;background:#171d33;color:#fff;border:1px solid #454d70;border-radius:5px;padding:13px;font-weight:900;touch-action:manipulation}
+.arcade-help{font-size:.72rem;color:var(--muted);line-height:1.5;margin:10px 0}
+@media(max-width:700px){.arcade-grid{grid-template-columns:1fr}.arcade-art{height:112px}.arcade-info p{min-height:unset}.arcade-modal{padding:16px}.arcade-controls button{padding:15px}}
+
+@media(max-width:850px){.navlinks{gap:12px;font-size:.72rem}.hero{grid-template-columns:1fr;gap:28px;padding-top:50px}.hero-art{height:360px;order:-1}.hero h1{font-size:clamp(4rem,17vw,6rem)}.games{grid-template-columns:repeat(2,1fr)}.feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.nav{height:64px}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:#0c1020;border-bottom:1px solid var(--line);padding:16px 4%;flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.navlinks a{padding:8px}.menu{display:inline-block}.navactions .status{display:none}.navactions .pillbtn{padding:9px 11px}.hero{padding:28px 0 42px;min-height:unset}.hero-art{height:270px}.moon{width:75px;height:75px}.hero h1{font-size:clamp(3.7rem,17vw,5.3rem);margin:17px 0}.hero p{font-size:.9rem}.hero-actions .primary,.hero-actions .outline{flex:1}.section-head{align-items:start;flex-direction:column}.section-head h2{font-size:3rem}.games{grid-template-columns:1fr}.cover{height:190px}.feature-grid,.news-grid,.community,.two-col{grid-template-columns:1fr}.cta{padding:24px;align-items:flex-start;flex-direction:column}.cta .primary{width:100%}section{padding:56px 0}.footerinner{flex-direction:column}.gameinfo p{min-height:unset}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+/* AFTERLIGHT ARENA: responsive, low-poly 2D combat prototype */
+.afterlight-panel{position:relative;overflow:hidden;border:1px solid #465078;border-radius:12px;padding:clamp(20px,4vw,42px);background:radial-gradient(ellipse at 78% 12%,#a88cff2b,transparent 35%),radial-gradient(ellipse at 8% 90%,#5cf4ef20,transparent 42%),linear-gradient(135deg,#11162a,#090b17 70%);box-shadow:0 20px 70px #0008}
+.afterlight-panel:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.12;background:repeating-linear-gradient(0deg,transparent 0 4px,#7be9ff 5px,transparent 6px)}
+.afterlight-content{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+.afterlight-kicker{font-size:.7rem;letter-spacing:3px;color:var(--cyan);font-weight:800}
+.afterlight-title{font:900 clamp(3rem,8vw,6.5rem)/.82 var(--display);letter-spacing:-1px;margin:16px 0;text-transform:uppercase}
+.afterlight-title span{display:block;background:linear-gradient(90deg,var(--cyan),#9c8bff 65%,var(--pink));background-clip:text;color:transparent}
+.afterlight-copy{max-width:560px;color:#b4bad2;line-height:1.75;font-size:.92rem}
+.afterlight-tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+.afterlight-tags span{border:1px solid #596184;background:#11182bba;padding:7px 10px;border-radius:4px;font-size:.65rem;letter-spacing:1px;color:#d9ddf7}
+.afterlight-preview{height:280px;position:relative;border:1px solid #5cf4ef55;overflow:hidden;background:linear-gradient(180deg,#171331,#090d1b 65%);clip-path:polygon(0 0,94% 0,100% 12%,100% 100%,6% 100%,0 88%)}
+.afterlight-preview:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 49.7%,#5cf4ef22 50%,transparent 50.3%),linear-gradient(0deg,transparent 49.7%,#a88cff22 50%,transparent 50.3%),repeating-linear-gradient(0deg,transparent 0 22px,#ffffff0a 23px 24px)}
+.preview-sun{position:absolute;width:130px;height:130px;border-radius:50%;right:18%;top:18px;background:radial-gradient(circle at 35% 30%,#e9ffff,#5cf4ef 30%,#9775ff 72%);box-shadow:0 0 70px #5cf4efaa}
+.preview-tower{position:absolute;bottom:0;width:13%;border:1px solid #5cf4ef55;background:linear-gradient(180deg,#28335b,#10172a);box-shadow:inset 0 0 22px #5cf4ef22}
+.preview-tower:after{content:"";position:absolute;inset:15% 20%;background:repeating-linear-gradient(0deg,#5cf4ef99 0 4px,transparent 4px 20px)}
+.preview-tower:nth-child(2){left:4%;height:52%}.preview-tower:nth-child(3){left:20%;height:74%}.preview-tower:nth-child(4){left:37%;height:48%}.preview-tower:nth-child(5){left:54%;height:83%}.preview-tower:nth-child(6){left:72%;height:58%}.preview-tower:nth-child(7){left:88%;height:69%}
+.preview-label{position:absolute;left:18px;bottom:16px;font:900 1.5rem var(--display);letter-spacing:2px;text-shadow:0 2px 12px #000}
+.afterlight-launch{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.afterlight-launch .primary{border:0}
+.afterlight-modalback{padding:8px!important}
+.afterlight-game-modal{width:min(1180px,100%);height:min(96vh,900px);max-height:96vh;overflow:auto;padding:clamp(10px,2vw,20px);border-color:#5cf4ef99;background:radial-gradient(ellipse at 50% 0%,#202044,#090c18 55%);display:flex;flex-direction:column}
+.game-topline{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.game-topline h2{font:900 clamp(1.6rem,4vw,2.5rem) var(--display);letter-spacing:2px;margin:2px 0}
+.game-setup{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.game-setup label{font-size:.62rem;letter-spacing:1px;color:#9fa8c9}
+.game-setup select{background:#151b30;color:#fff;border:1px solid #465078;border-radius:5px;padding:9px;font-size:.75rem}
+.game-hud{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#0a1020;border:1px solid #303958;padding:9px 12px;border-radius:6px;font-size:.72rem;color:#dce4ff}
+.game-hud strong{color:var(--cyan);font-size:1rem}
+.game-stage{position:relative;flex:1;min-height:280px;background:#070b16;border:1px solid #485477;border-radius:7px;overflow:hidden}
+#afterlightCanvas{width:100%;height:100%;min-height:280px;display:block;touch-action:none}
+.game-overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#050817c9;text-align:center;padding:20px}
+.game-overlay[hidden]{display:none}
+.game-overlay-inner{max-width:520px}
+.game-overlay h3{font:900 clamp(2rem,6vw,4rem) var(--display);margin:0 0 10px}
+.game-overlay p{color:#bbc2dc;font-size:.82rem;line-height:1.6}
+.game-bottom{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.game-controls{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.game-controls button{background:#151c32;color:#eaf5ff;border:1px solid #4b567e;border-radius:5px;padding:10px 13px;font-size:.68rem;font-weight:900;touch-action:none}
+.game-controls button:active{background:#285064}
+.game-controls .danger{border-color:#e65c9c;color:#ff9bcf}
+.game-tip{color:#9099b9;font-size:.65rem;line-height:1.45}
+@media(max-width:760px){.afterlight-content{grid-template-columns:1fr}.afterlight-preview{height:190px;order:-1}.afterlight-title{font-size:clamp(3rem,16vw,5rem)}.afterlight-game-modal{height:100dvh;max-height:100dvh;border-radius:0;padding:9px}.game-stage{min-height:250px;max-height:54vh}.game-hud{font-size:.62rem}.game-controls button{padding:12px 11px}.afterlight-modalback{padding:0!important}}
+
+</style>
+</head>
+<body>
+<header class="topbar"><div class="shell nav">
+<a class="brand" href="#home"><b>NEXUS</b> <span>GAMING</span></a>
+<nav class="navlinks" id="navlinks"><a href="#discover">DISCOVER</a><a href="#arena">ESPORTS</a><a href="#community">COMMUNITY</a><a href="#news">NEWS</a><a href="#leaderboard">LEADERBOARD</a></nav>
+<div class="navactions"><span class="status">GRID ONLINE</span><button class="pillbtn" id="profileBtn">PLAYER LOGIN</button><button class="pillbtn menu" id="menuBtn" aria-label="Open menu">☰</button></div>
+</div></header>
+<main id="home"><div class="shell">
+<section class="hero">
+<div class="hero-copy"><div class="eyebrow">THE NEXT ERA OF PLAY / SECTOR 09</div><h1>ENTER THE <span>AFTERLIGHT.</span></h1><p>Discover new worlds, follow the competitive scene, meet your player community and find your next obsession. One grid. Every side of gaming.</p><div class="hero-actions"><a class="primary" href="#discover">EXPLORE THE GRID ↗</a><a class="outline" href="#arena">ENTER THE ARENA</a></div><div class="hero-note">DISCOVER / COMPETE / CONNECT / LEVEL UP</div></div>
+<div class="hero-art" aria-label="Original futuristic neon city illustration"><div class="moon"></div><div class="cross"></div><div class="art-chip">◇ LIVE FROM SECTOR 09</div><div class="city"><i class="tower"></i><i class="tower"></i><i class="tower"></i><i class="tower"></i><i class="tower"></i><i class="tower"></i><i class="tower"></i></div><div class="art-label">NEXUS ORIGINAL / 001<strong>THE AFTERLIGHT</strong></div></div>
+</section>
+</div>
+
+<div class="shell">
+<section id="afterlight" aria-labelledby="afterlightHeading">
+<div class="section-head"><div><div class="eyebrow">NEXUS ORIGINAL / 001</div><h2>THE CITY IS YOURS</h2><p>Enter the Afterlight. Squad up, master mystic abilities and own the rooftops.</p></div><span class="tag">PLAYABLE PROTOTYPE</span></div>
+<div class="afterlight-panel"><div class="afterlight-content">
+<div>
+<div class="afterlight-kicker">SECTOR 09 // COMBAT SIMULATION</div>
+<h2 class="afterlight-title" id="afterlightHeading">NEXUS:<span>AFTERLIGHT</span></h2>
+<p class="afterlight-copy">A fast, close-quarters cyberpunk arena shooter. Zip between neon rooftops, phase through danger and unleash mystic energy in five-minute squad battles.</p>
+<div class="afterlight-tags"><span>1v1 · 2v2 · 3v3 · 4v4</span><span>5 MIN ROUNDS</span><span>SMG / SNIPER</span><span>ZIPLINE + MYSTIC</span></div>
+<div class="afterlight-launch"><button class="primary" id="launchAfterlight">ENTER THE ARENA ↗</button><span class="game-tip">Runs locally in your browser · no install</span></div>
+</div>
+<div class="afterlight-preview" aria-label="Stylised neon city skyline"><div class="preview-sun"></div><i class="preview-tower"></i><i class="preview-tower"></i><i class="preview-tower"></i><i class="preview-tower"></i><i class="preview-tower"></i><i class="preview-tower"></i><div class="preview-label">NIGHT CITY / SECTOR 09</div></div>
+</div></div>
+</section>
+</div>
+
+<div class="ticker"><div>✦ <b>DISCOVER NEW WORLDS</b> ✦ FOLLOW THE ESPORTS SCENE ✦ <b>FIND YOUR SQUAD</b> ✦ LEVEL UP YOUR GAME ✦ <b>WELCOME TO NEXUS</b> ✦ DISCOVER NEW WORLDS ✦ FOLLOW THE ESPORTS SCENE ✦ <b>FIND YOUR SQUAD</b> ✦ LEVEL UP YOUR GAME ✦ <b>WELCOME TO NEXUS</b></div></div>
+<div class="shell">
+<section id="discover"><div class="section-head"><div><div class="eyebrow">01 / THE COLLECTION</div><h2>FIND YOUR NEXT GAME</h2><p>Explore original game concepts, then jump into the NEXUS mini-arcade below.</p></div><a class="textlink" href="#arcade">PLAY FREE MINI-GAMES ↗</a></div>
+<div class="tools"><input class="search" id="gameSearch" placeholder="⌕ Search games..." aria-label="Search games"><div class="filters" id="filters"><button class="filter active" data-filter="all">ALL GAMES</button><button class="filter" data-filter="Action">ACTION</button><button class="filter" data-filter="Adventure">ADVENTURE</button><button class="filter" data-filter="Strategy">STRATEGY</button><button class="filter" data-filter="Racing">RACING</button></div></div>
+<div class="games" id="gameGrid">
+<article class="game" data-category="Action" data-name="The Afterlight"><div class="cover" style="--tone:#20244a;--glow:#5cf4ef88"><span class="covertag">N° 001 / FEATURED</span><svg viewBox="0 0 500 230" role="img" aria-label="Neon city concept artwork"><circle cx="350" cy="70" r="58" fill="#5cf4ef" opacity=".65"/><path d="M0 190L80 110l45 60 75-95 70 110 80-90 65 70 85-80v145H0Z" fill="#10152a" stroke="#5cf4ef" stroke-opacity=".5"/><path d="M35 230V130h55v100m42 0V90h70v140m38 0V145h72v85m45 0V105h60v125m40 0V155h55v75" fill="#151d35" stroke="#a88cff" stroke-width="2"/><path d="M50 150h20m80-35h35m58 55h35m58-45h28m55 45h25" stroke="#5cf4ef" stroke-width="7"/></svg></div><div class="gameinfo"><div class="gamerow"><h3>The Afterlight</h3><span class="genre">ACTION</span></div><p>Explore a neon megacity where every signal hides a new story.</p><div class="gamefoot"><span>CYBERPUNK / STORY</span><button class="details" data-title="The Afterlight">GAME INTEL ↗</button></div></div></article>
+<article class="game" data-category="Adventure" data-name="Abyss Unknown"><div class="cover" style="--tone:#101d42;--glow:#7b8dff88"><span class="covertag">N° 002 / DEEP SPACE</span><svg viewBox="0 0 500 230" role="img" aria-label="Cosmic portal concept artwork"><circle cx="250" cy="110" r="92" fill="none" stroke="#a88cff" stroke-width="3"/><circle cx="250" cy="110" r="68" fill="none" stroke="#5cf4ef" stroke-width="5" opacity=".8"/><circle cx="250" cy="110" r="42" fill="#5cf4ef" opacity=".22"/><path d="M0 190q80-60 150 0t150 0 200 0v40H0Z" fill="#0b1425"/><path d="M250 25l32 85-32 85-32-85Z" fill="#202b50" stroke="#5cf4ef" stroke-width="2"/></svg></div><div class="gameinfo"><div class="gamerow"><h3>Abyss Unknown</h3><span class="genre">ADVENTURE</span></div><p>Descend into the unknown and uncover what the dark has hidden.</p><div class="gamefoot"><span>COSMIC / MYSTERY</span><button class="details" data-title="Abyss Unknown">GAME INTEL ↗</button></div></div></article>
+<article class="game" data-category="Strategy" data-name="Kingdom Protocol"><div class="cover" style="--tone:#321b43;--glow:#f45ab588"><span class="covertag">N° 003 / TACTICAL</span><svg viewBox="0 0 500 230" role="img" aria-label="Futuristic fortress concept artwork"><path d="M35 230V110h70V65h65v165m35 0V95h95v135m28 0V55h75v175m35 0V125h45v105" fill="#17192d" stroke="#f45ab5" stroke-width="3"/><path d="M55 145h25v35H55m70-85h30v45h-30m95 20h30v35h-30m85-85h30v45h-30m80 15h20v30h-20" fill="#f45ab5" opacity=".8"/><path d="M0 210h500" stroke="#5cf4ef" stroke-width="3"/></svg></div><div class="gameinfo"><div class="gamerow"><h3>Kingdom Protocol</h3><span class="genre">STRATEGY</span></div><p>Build your empire, read the battlefield and outthink every rival.</p><div class="gamefoot"><span>TACTICS / EMPIRE</span><button class="details" data-title="Kingdom Protocol">GAME INTEL ↗</button></div></div></article>
+<article class="game" data-category="Racing" data-name="Velocity X"><div class="cover" style="--tone:#3b2442;--glow:#ff9a6888"><span class="covertag">N° 004 / HYPERDRIVE</span><svg viewBox="0 0 500 230" role="img" aria-label="Neon racing car concept artwork"><path d="M0 185L500 65v165H0Z" fill="#15182a"/><path d="M0 210L500 90M0 230L500 110" stroke="#5cf4ef" stroke-width="3" opacity=".6"/><path d="M95 155l85-50 130 5 75 45-22 42H110Z" fill="#19233b" stroke="#ff9a68" stroke-width="4"/><path d="M205 108l32-45h65l35 50" fill="#25324a" stroke="#5cf4ef" stroke-width="4"/><circle cx="160" cy="197" r="24" fill="#080912" stroke="#a88cff" stroke-width="7"/><circle cx="345" cy="197" r="24" fill="#080912" stroke="#a88cff" stroke-width="7"/></svg></div><div class="gameinfo"><div class="gamerow"><h3>Velocity X</h3><span class="genre">RACING</span></div><p>Hit the neon circuit, master every corner and chase the perfect lap.</p><div class="gamefoot"><span>SPEED / CIRCUIT</span><button class="details" data-title="Velocity X">GAME INTEL ↗</button></div></div></article>
+<article class="game" data-category="Action" data-name="Shadow Circuit"><div class="cover" style="--tone:#123c42;--glow:#5cf4ef77"><span class="covertag">N° 005 / STEALTH</span><svg viewBox="0 0 500 230" role="img" aria-label="Stealth warrior concept artwork"><circle cx="250" cy="100" r="90" fill="#5cf4ef" opacity=".1"/><path d="M0 190l90-90 60 70 90-110 85 120 85-85 90 100v35H0Z" fill="#0b1720"/><path d="M195 230l15-95 40-45 50 12 35 60 12 68" fill="#111827" stroke="#5cf4ef" stroke-width="3"/><path d="M220 130l32-35 52 15 10 40-52 18Z" fill="#090d17" stroke="#a88cff" stroke-width="4"/></svg></div><div class="gameinfo"><div class="gamerow"><h3>Shadow Circuit</h3><span class="genre">ACTION</span></div><p>Master stealth, timing and precision in a city that never sleeps.</p><div class="gamefoot"><span>STEALTH / SKILL</span><button class="details" data-title="Shadow Circuit">GAME INTEL ↗</button></div></div></article>
+<article class="game" data-category="Adventure" data-name="Starfall Echo"><div class="cover" style="--tone:#17274a;--glow:#a88cff88"><span class="covertag">N° 006 / EXPLORATION</span><svg viewBox="0 0 500 230" role="img" aria-label="Alien planet concept artwork"><circle cx="270" cy="125" r="78" fill="#a88cff" opacity=".22"/><path d="M0 185q90-60 180 0t170-5 150 0v50H0Z" fill="#0a1326"/><path d="M270 45l55 90-55 70-55-70Z" fill="#1c3150" stroke="#5cf4ef" stroke-width="3"/><path d="M270 65v120m-38-58h76" stroke="#f45ab5" stroke-width="2"/><g fill="#5cf4ef"><circle cx="75" cy="50" r="2"/><circle cx="430" cy="45" r="2"/><circle cx="390" cy="170" r="2"/><circle cx="145" cy="150" r="2"/></g></svg></div><div class="gameinfo"><div class="gamerow"><h3>Starfall Echo</h3><span class="genre">ADVENTURE</span></div><p>Trace a lost signal across strange planets and forgotten stations.</p><div class="gamefoot"><span>SPACE / EXPLORATION</span><button class="details" data-title="Starfall Echo">GAME INTEL ↗</button></div></div></article>
+</div><div class="empty" id="empty">NO SIGNAL FOUND. TRY ANOTHER SEARCH.</div></section>
+
+
+<section id="arcade"><div class="section-head"><div><div class="eyebrow">03 / LOW-SPEC ARCADE</div><h2>PLAY THE GRID</h2><p>Three original mini-games. Instant browser play, no downloads, no heavy 3D.</p></div><span class="tag">LOW-END FRIENDLY</span></div>
+<div class="arcade-grid">
+<article class="arcade-card"><div class="arcade-art"><div class="arcade-glyph">避</div></div><div class="arcade-info"><div class="arcade-meta"><span>ARCADE / SURVIVAL</span><span>2D · LIGHT</span></div><h3>NEON DODGE</h3><p>Weave through falling energy blocks. Survive as long as you can and beat your high score.</p><button class="play-now" data-arcade="dodge">PLAY NOW ↗</button></div></article>
+<article class="arcade-card"><div class="arcade-art" style="background:radial-gradient(circle at 50% 50%,#a88cff44,transparent 45%),linear-gradient(135deg,#24153e,#090c18)"><div class="arcade-glyph" style="color:#c19cff">◎</div></div><div class="arcade-info"><div class="arcade-meta"><span>REFLEX / SCORE ATTACK</span><span>2D · LIGHT</span></div><h3>ORBIT BLAST</h3><p>Hit the moving energy core before it jumps. Score as many points as possible in 20 seconds.</p><button class="play-now" data-arcade="orbit">PLAY NOW ↗</button></div></article>
+<article class="arcade-card"><div class="arcade-art" style="background:radial-gradient(circle at 50% 50%,#f45ab533,transparent 45%),linear-gradient(135deg,#30172f,#090c18)"><div class="arcade-glyph" style="color:#ff83c9">▦</div></div><div class="arcade-info"><div class="arcade-meta"><span>PUZZLE / MEMORY</span><span>2D · LIGHT</span></div><h3>CYBER SEQUENCE</h3><p>Memorise the glowing tile pattern, then repeat it. Each round adds one more step.</p><button class="play-now" data-arcade="memory">PLAY NOW ↗</button></div></article>
+</div><p class="notice" style="margin-top:16px">These are original NEXUS mini-games that run directly in your browser. They are lightweight 2D demos, not cloud multiplayer games.</p></section>
+
+<section id="arena"><div class="section-head"><div><div class="eyebrow">04 / COMPETITIVE NETWORK</div><h2>ENTER THE ARENA</h2><p>Esports desk: sample events and schedules for the platform preview.</p></div><span class="tag">DEMO DATA</span></div><div class="two-col"><div class="panel"><h3>UPCOMING DROPS</h3><div class="rowitem"><span class="rank">01</span><div class="rowmeta"><b>NEXUS OPEN // VALORANT</b><small>Community cup · Sample event</small></div><span class="tag">SOON</span></div><div class="rowitem"><span class="rank">02</span><div class="rowmeta"><b>ROCKET LEAGUE // NIGHT SHIFT</b><small>2v2 bracket · Sample event</small></div><span class="tag">SOON</span></div><div class="rowitem"><span class="rank">03</span><div class="rowmeta"><b>FIGHTING GAME // CIRCUIT ZERO</b><small>Open bracket · Sample event</small></div><span class="tag">SOON</span></div></div><div class="panel" id="leaderboard"><h3>GRID LEADERBOARD</h3><div class="rowitem"><span class="rank">01</span><div class="avatar">NX</div><div class="rowmeta"><b>NeonViper</b><small>Sector champion</small></div><span class="score">9,840 XP</span></div><div class="rowitem"><span class="rank">02</span><div class="avatar">07</div><div class="rowmeta"><b>GhostPixel</b><small>Night runner</small></div><span class="score">8,920 XP</span></div><div class="rowitem"><span class="rank">03</span><div class="avatar">CY</div><div class="rowmeta"><b>CyberNova</b><small>Arcade ace</small></div><span class="score">8,110 XP</span></div><p class="notice">Preview leaderboard only. Real shared rankings require a connected database.</p></div></div></section>
+
+<section id="community"><div class="section-head"><div><div class="eyebrow">05 / PLAYER FREQUENCY</div><h2>COMMUNITY SIGNAL</h2><p>React to sample posts. Your reactions are saved on this device only.</p></div><button class="outline" id="postBtn">+ CREATE POST</button></div><div class="community"><article class="post"><div class="posthead"><div class="avatar">NV</div><div><b>NeonViper</b><small>SECTOR 09 · 2H AGO</small></div></div><p>What's the one game world you wish you could explore for a full weekend? Mine is a city with endless rooftops, secret alleys and a soundtrack that never misses.</p><div class="postactions"><button class="like">♡ <span>24</span> SIGNAL</button><span class="tag">DISCUSSION</span></div></article><article class="post"><div class="posthead"><div class="avatar">GP</div><div><b>GhostPixel</b><small>ARCADE DISTRICT · 5H AGO</small></div></div><p>Squad check: what role do you play? Entry fragger, support, strategist or the one who somehow clutches with 1 HP?</p><div class="postactions"><button class="like">♡ <span>18</span> SIGNAL</button><span class="tag">SQUAD TALK</span></div></article></div></section>
+
+<section id="news"><div class="section-head"><div><div class="eyebrow">06 / TRANSMISSIONS</div><h2>THE NEWS FEED</h2><p>Editorial placeholders for future gaming coverage.</p></div><span class="tag">EDITORIAL PREVIEW</span></div><div class="news-grid"><article class="news"><div class="newsart"></div><div class="newsbody"><small>INDUSTRY / FEATURE</small><h3>How player communities shape the next generation of games</h3><p>A future NEXUS feature exploring the people behind the pixels.</p></div></article><article class="news"><div class="newsart" style="background:radial-gradient(circle at 35% 40%,#f45ab588,transparent 25%),linear-gradient(135deg,#331b45,#11152b)"></div><div class="newsbody"><small>ESPORTS / SPOTLIGHT</small><h3>Inside the strategy behind high-pressure competition</h3><p>Our planned competitive desk will cover teams, tactics and tournaments.</p></div></article><article class="news"><div class="newsart" style="background:radial-gradient(circle at 70% 30%,#a88cff99,transparent 24%),linear-gradient(135deg,#18254b,#101321)"></div><div class="newsbody"><small>RELEASE RADAR</small><h3>What makes a game worth adding to your wishlist?</h3><p>Reviews and release coverage will arrive as the editorial section grows.</p></div></article></div></section>
+
+<section><div class="cta"><div><div class="eyebrow">05 / YOUR PLAYER HUB</div><h2>YOUR NEXT LEVEL<br>STARTS HERE.</h2><p>Create a local demo profile to preview the player card and save a display name on this device. This is not a real online account yet.</p></div><button class="primary" id="ctaProfile">INITIALISE PLAYER PROFILE ↗</button></div></section>
+</div></main>
+<footer><div class="shell footerinner"><div class="footbrand"><b>NEXUS</b> GAMING</div><div>DISCOVER / COMPETE / CONNECT</div><div>© <span id="year"></span> NEXUS GAMING · INDEPENDENT FAN CONCEPT</div></div></footer>
+
+
+
+<div class="modalback afterlight-modalback" id="afterlightModal">
+<div class="modal afterlight-game-modal">
+<div class="game-topline"><div><div class="eyebrow">NEXUS ORIGINAL / LIVE COMBAT</div><h2>NEXUS: AFTERLIGHT</h2></div><button class="outline" id="exitAfterlight">✕ EXIT</button></div>
+<div class="game-setup">
+<label for="teamMode">SQUAD MODE</label><select id="teamMode"><option value="1">1v1 / DUEL</option><option value="2" selected>2v2 / DUO</option><option value="3">3v3 / TRIO</option><option value="4">4v4 / SQUAD</option></select>
+<label for="weaponMode">LOADOUT</label><select id="weaponMode"><option value="smg">VOLT SMG / RAPID</option><option value="sniper">PHANTOM SNIPER / HEAVY</option></select>
+<label for="powerMode">MYSTIC CORE</label><select id="powerMode"><option value="pulse">NOVA PULSE</option><option value="blink">PHASE BLINK</option><option value="shield">AEGIS SHIELD</option></select>
+<button class="primary" id="startAfterlight">START 5:00 ROUND</button>
+</div>
+<div class="game-hud"><span>BLUE SQUAD <strong id="blueScore">0</strong></span><span>TIME <strong id="matchClock">05:00</strong></span><span>RED SQUAD <strong id="redScore">0</strong></span><span>HP <strong id="playerHP">100</strong></span><span id="weaponHud">VOLT SMG</span></div>
+<div class="game-stage">
+<canvas id="afterlightCanvas" width="960" height="600" aria-label="NEXUS Afterlight cyberpunk arena game"></canvas>
+<div class="game-overlay" id="gameOverlay"><div class="game-overlay-inner"><div class="eyebrow">WELCOME TO SECTOR 09</div><h3>OWN THE NIGHT.</h3><p>Pick your squad size and loadout, then start the five-minute round. Fight enemy bots, use the rooftops and control the city.</p><button class="primary" id="overlayStart">DEPLOY SQUAD ↗</button></div></div>
+</div>
+<div class="game-bottom">
+<div class="game-controls"><button id="moveUp">▲</button><button id="moveLeft">◀</button><button id="moveDown">▼</button><button id="moveRight">▶</button></div>
+<div class="game-controls"><button id="jumpBtn">JUMP / DASH</button><button id="zipBtn">ZIPLINE</button><button id="powerBtn">MYSTIC POWER</button><button id="fireBtn" class="danger">FIRE</button><button id="musicBtn">♫ LO-FI: OFF</button></div>
+</div>
+<div class="game-tip">PC: WASD / arrows to move · mouse to aim + click to fire · Space jump/dash · E zipline · Q mystic power · 1/2 switch weapon. Mobile: use the directional pad, FIRE and ability buttons. Local bot match simulation; online multiplayer is not connected.</div>
+</div></div>
+
+<div class="modalback" id="arcadeModal"><div class="modal arcade-modal">
+<div class="eyebrow">NEXUS ARCADE / LIVE SESSION</div><h2 id="arcadeTitle">NEON DODGE</h2>
+<div class="arcade-hud"><span id="arcadeScore">SCORE 0</span><span id="arcadeStatus">READY</span></div>
+<canvas id="arcadeCanvas" width="720" height="420" aria-label="Playable NEXUS mini game"></canvas>
+<div class="arcade-controls" id="dodgeControls"><button id="moveLeft">◀ LEFT</button><button id="moveRight">RIGHT ▶</button></div>
+<div class="arcade-controls"><button id="arcadeStart">START / RESTART</button><button data-close="arcadeModal">EXIT GAME</button></div>
+<p class="arcade-help" id="arcadeHelp">Move with the left and right buttons, or use your keyboard arrow keys. Avoid the falling blocks.</p>
+</div></div>
+
+<div class="modalback" id="gameModal"><div class="modal"><div class="eyebrow">NEXUS INTELLIGENCE / CONCEPT FILE</div><h2 id="gameTitle">GAME INTEL</h2><p id="gameText">Original fictional concept listing. Not currently playable.</p><p class="notice">This title is a fictional showcase concept. No download or gameplay is available from this card.</p><button class="primary" data-close="gameModal">BACK TO THE GRID</button></div></div>
+<div class="modalback" id="profileModal"><div class="modal"><div class="eyebrow">PLAYER ID / LOCAL PREVIEW</div><h2>INITIALISE PROFILE</h2><p>Choose a display name to preview your NEXUS player card on this device.</p><label for="playerName">DISPLAY NAME</label><input class="field" id="playerName" maxlength="20" placeholder="e.g. NeonRider"><div class="modalactions"><button class="primary" id="saveProfile">SAVE LOCAL PROFILE</button><button class="outline" data-close="profileModal">CANCEL</button></div><p class="notice">Demo only: this profile is stored in this browser, not on a server. Do not enter passwords or sensitive information.</p></div></div>
+<div class="modalback" id="postModal"><div class="modal"><div class="eyebrow">COMMUNITY / LOCAL DRAFT</div><h2>CREATE A SIGNAL</h2><p>Write a short post preview. It will appear only in this browser session.</p><textarea class="field" id="postText" rows="4" maxlength="240" placeholder="What's happening in your gaming universe?"></textarea><div class="modalactions"><button class="primary" id="publishPost">ADD LOCAL POST</button><button class="outline" data-close="postModal">CANCEL</button></div></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let activeFilter='all';
+
+// NEXUS: AFTERLIGHT — local 2D squad-combat prototype. Team mates and opponents are bots.
+const ACanvas=$('#afterlightCanvas'), ACtx=ACanvas.getContext('2d');
+const AW=960,AH=600, WORLD_W=1800,WORLD_H=1200;
+let aRunning=false,aFrame=0,aLast=0,aTimer=300,aBlue=0,aRed=0,aEntities=[],aShots=[],aParticles=[],aKeys={},aAim={x:AW/2,y:AH/2},aCamera={x:0,y:0},aPlayer=null,aMode=2,aWeapon='smg',aPower='pulse',aMusic=null,aMusicTimer=null,aMusicOn=false,aTouch={};
+const aBuildings=[
+{x:90,y:80,w:260,h:170},{x:450,y:60,w:230,h:210},{x:830,y:70,w:260,h:160},{x:1250,y:80,w:390,h:190},
+{x:70,y:410,w:250,h:190},{x:440,y:390,w:220,h:240},{x:840,y:410,w:290,h:190},{x:1280,y:430,w:350,h:210},
+{x:100,y:830,w:300,h:250},{x:510,y:850,w:250,h:230},{x:900,y:850,w:250,h:220},{x:1290,y:840,w:330,h:250}
+];
+const aZip=[{x:390,y:320},{x:760,y:300},{x:1170,y:320},{x:410,y:790},{x:800,y:780},{x:1200,y:770}];
+const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
+function aRectHit(x,y,r){return aBuildings.some(b=>x+r>b.x&&x-r<b.x+b.w&&y+r>b.y&&y-r<b.y+b.h)}
+function aFreeSpawn(team,index){const base=team===0?{x:260,y:600}:{x:1540,y:600};return{x:base.x+(Math.random()-.5)*100,y:base.y+(index-(aMode-1)/2)*55}}
+function aMakeEntity(team,index,isPlayer=false){const p=aFreeSpawn(team,index);return{x:p.x,y:p.y,hp:100,max:100,team,isPlayer,alive:true,respawn:0,angle:team===0?0:Math.PI,vx:0,vy:0,cool:0,shield:0,zip:0,flash:0,name:isPlayer?'YOU':(team===0?'ALLY ':'RIVAL ')+(index+1),kills:0}}
+function aReset(){
+  aMode=Number($('#teamMode').value);aWeapon=$('#weaponMode').value;aPower=$('#powerMode').value;
+  aTimer=300;aBlue=0;aRed=0;aFrame=0;aShots=[];aParticles=[];aEntities=[];
+  for(let i=0;i<aMode;i++)aEntities.push(aMakeEntity(0,i,i===0));
+  for(let i=0;i<aMode;i++)aEntities.push(aMakeEntity(1,i,false));
+  aPlayer=aEntities[0];aRunning=true;aLast=0;$('#gameOverlay').hidden=true;$('#weaponHud').textContent=aWeapon==='smg'?'VOLT SMG':'PHANTOM SNIPER';
+  aUpdateHud();aLoopStart();
+}
+function aUpdateHud(){
+  $('#blueScore').textContent=aBlue;$('#redScore').textContent=aRed;$('#matchClock').textContent=String(Math.floor(aTimer/60)).padStart(2,'0')+':'+String(Math.ceil(aTimer%60)).padStart(2,'0');
+  $('#playerHP').textContent=aPlayer?Math.max(0,Math.ceil(aPlayer.hp)):100;
+  $('#powerBtn').textContent=(aPower==='pulse'?'NOVA PULSE':aPower==='blink'?'PHASE BLINK':'AEGIS SHIELD')+' · Q';
+}
+function aWorldToScreen(x,y){return{x:x-aCamera.x,y:y-aCamera.y}}
+function aDrawCity(){
+  ACtx.fillStyle='#090d1a';ACtx.fillRect(0,0,AW,AH);
+  ACtx.save();ACtx.translate(-aCamera.x,-aCamera.y);
+  // Streets and neon lane markings
+  ACtx.fillStyle='#11182a';ACtx.fillRect(0,0,WORLD_W,WORLD_H);
+  ACtx.strokeStyle='#26324c';ACtx.lineWidth=3;ACtx.setLineDash([28,22]);
+  for(let y=0;y<=WORLD_H;y+=300){ACtx.beginPath();ACtx.moveTo(0,y);ACtx.lineTo(WORLD_W,y);ACtx.stroke()}
+  for(let x=0;x<=WORLD_W;x+=450){ACtx.beginPath();ACtx.moveTo(x,0);ACtx.lineTo(x,WORLD_H);ACtx.stroke()}
+  ACtx.setLineDash([]);
+  for(const b of aBuildings){
+    const grad=ACtx.createLinearGradient(b.x,b.y,b.x+b.w,b.y+b.h);grad.addColorStop(0,'#222b49');grad.addColorStop(1,'#10172a');
+    ACtx.fillStyle=grad;ACtx.fillRect(b.x,b.y,b.w,b.h);ACtx.strokeStyle='#52618a';ACtx.lineWidth=2;ACtx.strokeRect(b.x,b.y,b.w,b.h);
+    ACtx.fillStyle='#5cf4ef';for(let x=b.x+18;x<b.x+b.w-10;x+=34){for(let y=b.y+18;y<b.y+b.h-10;y+=35){ACtx.globalAlpha=.38+Math.random()*.15;ACtx.fillRect(x,y,13,5)}}ACtx.globalAlpha=1;
+    ACtx.fillStyle='#a88cff';ACtx.fillRect(b.x+8,b.y+b.h-10,b.w-16,3);
+  }
+  // Rooftop neon signage and zipline cables
+  ACtx.font='bold 20px Arial';ACtx.fillStyle='#5cf4ef';ACtx.globalAlpha=.45;
+  ['NIGHT MARKET','SECTOR 09','AFTERLIGHT','NEXUS','NEON DISTRICT'].forEach((t,i)=>ACtx.fillText(t,150+i*340,350+(i%2)*390));ACtx.globalAlpha=1;
+  ACtx.strokeStyle='#a88cff';ACtx.lineWidth=2;ACtx.setLineDash([10,8]);
+  for(let i=0;i<aZip.length;i+=2){ACtx.beginPath();ACtx.moveTo(aZip[i].x,aZip[i].y);ACtx.lineTo(aZip[i+1].x,aZip[i+1].y);ACtx.stroke()}
+  ACtx.setLineDash([]);
+  for(const z of aZip){ACtx.beginPath();ACtx.arc(z.x,z.y,13,0,Math.PI*2);ACtx.fillStyle='#5cf4ef';ACtx.shadowColor='#5cf4ef';ACtx.shadowBlur=18;ACtx.fill();ACtx.shadowBlur=0;ACtx.strokeStyle='#eaffff';ACtx.stroke()}
+  // Rain streaks, deliberately few for low-end devices
+  ACtx.strokeStyle='#6ca9c944';ACtx.lineWidth=1;for(let i=0;i<42;i++){let x=(i*137+aFrame*1.4)%WORLD_W,y=(i*79+aFrame*3)%WORLD_H;ACtx.beginPath();ACtx.moveTo(x,y);ACtx.lineTo(x-5,y+15);ACtx.stroke()}
+  ACtx.restore();
+}
+function aDrawEntity(e){
+  if(!e.alive)return;
+  ACtx.save();ACtx.translate(e.x-aCamera.x,e.y-aCamera.y);ACtx.rotate(e.angle);
+  ACtx.fillStyle=e.team===0?'#5cf4ef':'#ff5ca8';ACtx.shadowColor=ACtx.fillStyle;ACtx.shadowBlur=e.isPlayer?20:11;
+  ACtx.beginPath();ACtx.moveTo(19,0);ACtx.lineTo(-12,-12);ACtx.lineTo(-8,0);ACtx.lineTo(-12,12);ACtx.closePath();ACtx.fill();ACtx.shadowBlur=0;
+  ACtx.fillStyle='#eefaff';ACtx.fillRect(0,-3,25,6);
+  ACtx.restore();
+  ACtx.fillStyle='#252d45';ACtx.fillRect(e.x-aCamera.x-18,e.y-aCamera.y-27,36,5);ACtx.fillStyle=e.team===0?'#5cf4ef':'#ff5ca8';ACtx.fillRect(e.x-aCamera.x-18,e.y-aCamera.y-27,36*clamp(e.hp/100,0,1),5);
+  if(e.isPlayer){ACtx.fillStyle='#fff';ACtx.font='bold 12px Arial';ACtx.textAlign='center';ACtx.fillText('YOU',e.x-aCamera.x,e.y-aCamera.y-34)}
+}
+function aShoot(e,angle){
+  if(!e.alive||e.cool>0)return;
+  const sniper=aWeapon==='sniper'&&e.isPlayer;
+  e.cool=e.isPlayer?(sniper?52:10):(sniper?70:28);
+  const speed=sniper?18:13,damage=sniper?48:13;
+  aShots.push({x:e.x+Math.cos(angle)*20,y:e.y+Math.sin(angle)*20,vx:Math.cos(angle)*speed,vy:Math.sin(angle)*speed,team:e.team,damage:e.isPlayer?damage:10,life:sniper?70:48,color:e.team===0?'#5cf4ef':'#ff5ca8',pierce:sniper?1:0});
+  for(let i=0;i<3;i++)aParticles.push({x:e.x+Math.cos(angle)*25,y:e.y+Math.sin(angle)*25,vx:(Math.random()-.5)*2,vy:(Math.random()-.5)*2,life:12,color:'#fff'});
+}
+function aNearestEnemy(e){let best=null,dist=1e9;for(const t of aEntities){if(t.team===e.team||!t.alive)continue;let d=Math.hypot(t.x-e.x,t.y-e.y);if(d<dist){dist=d;best=t}}return best}
+function aMove(e,dx,dy){
+  const mag=Math.hypot(dx,dy)||1;dx=dx/mag;dy=dy/mag;
+  const speed=e.isPlayer?3.7:2.0;const nx=clamp(e.x+dx*speed,28,WORLD_W-28),ny=clamp(e.y+dy*speed,28,WORLD_H-28);
+  if(!aRectHit(nx,e.y,15))e.x=nx;if(!aRectHit(e.x,ny,15))e.y=ny;
+}
+function aDamage(target,damage,attacker){
+  if(!target.alive)return;
+  if(target.shield>0)damage*=.35;
+  target.hp-=damage;target.flash=7;
+  for(let i=0;i<5;i++)aParticles.push({x:target.x,y:target.y,vx:(Math.random()-.5)*4,vy:(Math.random()-.5)*4,life:20,color:target.team===0?'#5cf4ef':'#ff5ca8'});
+  if(target.hp<=0){target.alive=false;target.respawn=100; if(attacker&&attacker.team===0)aBlue++;else aRed++; if(attacker)attacker.kills++;aUpdateHud()}
+}
+function aPlayerAction(action){
+  if(!aPlayer||!aRunning)return;
+  if(action==='jump'){const dx=Math.cos(aPlayer.angle),dy=Math.sin(aPlayer.angle);aPlayer.x=clamp(aPlayer.x+dx*105,20,WORLD_W-20);aPlayer.y=clamp(aPlayer.y+dy*105,20,WORLD_H-20);aPlayer.shield=16;for(let i=0;i<12;i++)aParticles.push({x:aPlayer.x,y:aPlayer.y,vx:(Math.random()-.5)*5,vy:(Math.random()-.5)*5,life:22,color:'#a88cff'})}
+  if(action==='zip'){let nearest=aZip[0],dist=1e9;for(const z of aZip){let d=Math.hypot(z.x-aPlayer.x,z.y-aPlayer.y);if(d<dist){dist=d;nearest=z}}if(dist<460){const dx=nearest.x-aPlayer.x,dy=nearest.y-aPlayer.y;aPlayer.x+=dx*.86;aPlayer.y+=dy*.86;aPlayer.shield=18;for(let i=0;i<20;i++)aParticles.push({x:aPlayer.x,y:aPlayer.y,vx:(Math.random()-.5)*6,vy:(Math.random()-.5)*6,life:24,color:'#5cf4ef'})}else toast('NO ZIPLINE IN RANGE')}
+  if(action==='power'){
+    if(aPower==='blink'){const e=aNearestEnemy(aPlayer);if(e){const ang=Math.atan2(e.y-aPlayer.y,e.x-aPlayer.x);aPlayer.x=clamp(aPlayer.x+Math.cos(ang)*155,20,WORLD_W-20);aPlayer.y=clamp(aPlayer.y+Math.sin(ang)*155,20,WORLD_H-20)}aPlayer.shield=35}
+    else if(aPower==='shield'){aPlayer.shield=140}
+    else {for(const e of aEntities){if(e.team!==aPlayer.team&&e.alive&&Math.hypot(e.x-aPlayer.x,e.y-aPlayer.y)<230)aDamage(e,34,aPlayer)}for(let i=0;i<50;i++)aParticles.push({x:aPlayer.x,y:aPlayer.y,vx:(Math.random()-.5)*9,vy:(Math.random()-.5)*9,life:28,color:'#a88cff'})}
+  }
+}
+function aUpdate(){
+  aFrame++;if(aFrame%30===0){aTimer=Math.max(0,aTimer-1);aUpdateHud();if(aTimer<=0){aFinish();return}}
+  for(const e of aEntities){
+    if(!e.alive){e.respawn--;if(e.respawn<=0){const p=aFreeSpawn(e.team,Math.floor(Math.random()*aMode));e.x=p.x;e.y=p.y;e.hp=100;e.alive=true}continue}
+    if(e.cool>0)e.cool--;if(e.shield>0)e.shield--;
+    if(e.isPlayer){
+      let dx=(aKeys.ArrowRight||aKeys.d||aTouch.right?1:0)-(aKeys.ArrowLeft||aKeys.a||aTouch.left?1:0),dy=(aKeys.ArrowDown||aKeys.s||aTouch.down?1:0)-(aKeys.ArrowUp||aKeys.w||aTouch.up?1:0);
+      if(dx||dy)aMove(e,dx,dy);
+      if(aKeys[' ']||aTouch.jump){if(aFrame%28===0)aPlayerAction('jump')}
+      if(aKeys.e&&aFrame%50===0)aPlayerAction('zip');
+      if(aKeys.q&&aFrame%60===0)aPlayerAction('power');
+      if(aKeys['1']){aWeapon='smg';$('#weaponMode').value='smg';$('#weaponHud').textContent='VOLT SMG';aKeys['1']=false}
+      if(aKeys['2']){aWeapon='sniper';$('#weaponMode').value='sniper';$('#weaponHud').textContent='PHANTOM SNIPER';aKeys['2']=false}
+      if(aTouch.fire){const target=aNearestEnemy(e);if(target)e.angle=Math.atan2(target.y-e.y,target.x-e.x)}
+      const wx=aAim.x+aCamera.x,wy=aAim.y+aCamera.y;if(!aTouch.fire)e.angle=Math.atan2(wy-e.y,wx-e.x);
+      if(aKeys.fire||aTouch.fire)aShoot(e,e.angle);
+    }else{
+      const target=aNearestEnemy(e);if(!target)continue;
+      const d=Math.hypot(target.x-e.x,target.y-e.y),ang=Math.atan2(target.y-e.y,target.x-e.x);e.angle=ang;
+      if(d>230)aMove(e,Math.cos(ang)+(Math.random()-.5)*.2,Math.sin(ang)+(Math.random()-.5)*.2);
+      else if(d<130)aMove(e,-Math.cos(ang),-Math.sin(ang));
+      if(d<480&&Math.random()<.22)aShoot(e,ang);
+    }
+  }
+  for(const s of aShots){s.x+=s.vx;s.y+=s.vy;s.life--;for(const e of aEntities){if(!e.alive||e.team===s.team)continue;if(Math.hypot(e.x-s.x,e.y-s.y)<17){aDamage(e,s.damage,aEntities.find(x=>x.team===s.team&&x.isPlayer));s.life=0;break}}}
+  aShots=aShots.filter(s=>s.life>0&&s.x>0&&s.x<WORLD_W&&s.y>0&&s.y<WORLD_H);
+  for(const p of aParticles){p.x+=p.vx;p.y+=p.vy;p.life--}aParticles=aParticles.filter(p=>p.life>0);
+  aCamera.x=clamp(aPlayer.x-AW/2,0,WORLD_W-AW);aCamera.y=clamp(aPlayer.y-AH/2,0,WORLD_H-AH);
+}
+function aRender(){
+  aDrawCity();
+  for(const s of aShots){ACtx.fillStyle=s.color;ACtx.shadowColor=s.color;ACtx.shadowBlur=13;ACtx.beginPath();ACtx.arc(s.x-aCamera.x,s.y-aCamera.y,4,0,Math.PI*2);ACtx.fill();ACtx.shadowBlur=0}
+  for(const p of aParticles){ACtx.globalAlpha=clamp(p.life/25,0,1);ACtx.fillStyle=p.color;ACtx.fillRect(p.x-aCamera.x,p.y-aCamera.y,4,4)}ACtx.globalAlpha=1;
+  for(const e of aEntities)aDrawEntity(e);
+  // compass + minimap
+  ACtx.fillStyle='#070b19cc';ACtx.fillRect(AW-142,12,128,82);ACtx.strokeStyle='#5cf4ef88';ACtx.strokeRect(AW-142,12,128,82);
+  for(const e of aEntities){if(!e.alive)continue;ACtx.fillStyle=e.team===0?'#5cf4ef':'#ff5ca8';ACtx.fillRect(AW-138+e.x/WORLD_W*120,16+e.y/WORLD_H*74,4,4)}
+  ACtx.fillStyle='#dce6ff';ACtx.font='bold 11px Arial';ACtx.fillText('SECTOR 09',16,24);
+  if(aPlayer&&aPlayer.shield>0){ACtx.strokeStyle='#a88cff';ACtx.lineWidth=3;ACtx.beginPath();ACtx.arc(aPlayer.x-aCamera.x,aPlayer.y-aCamera.y,28,0,Math.PI*2);ACtx.stroke()}
+}
+function aLoop(stamp){if(!aRunning)return;if(stamp-aLast>32){aLast=stamp;aUpdate();aRender()}if(aRunning)aRaf=requestAnimationFrame(aLoop)}
+let aRaf=0;
+function aLoopStart(){if(aRaf)cancelAnimationFrame(aRaf);aRaf=requestAnimationFrame(aLoop)}
+function aFinish(){aRunning=false;$('#gameOverlay').hidden=false;const won=aBlue>aRed;$('#gameOverlay .eyebrow').textContent='SECTOR 09 / MATCH COMPLETE';$('#gameOverlay h3').textContent=won?'CITY SECURED.':'SIGNAL LOST.';$('#gameOverlay p').textContent=`Final score ${aBlue} : ${aRed}. ${won?'Your squad controlled the Afterlight.':'The rival squad took the sector.'} Deploy again for another five-minute round.`;$('#overlayStart').textContent='PLAY AGAIN';}
+function aOpen(){openModal('afterlightModal');aRender();$('#gameOverlay').hidden=false;$('#gameOverlay .eyebrow').textContent='WELCOME TO SECTOR 09';$('#gameOverlay h3').textContent='OWN THE NIGHT.';$('#gameOverlay p').textContent='Choose your mode and loadout. Bots fill both teams for this offline prototype.';$('#overlayStart').textContent='DEPLOY SQUAD ↗'}
+$('#launchAfterlight').addEventListener('click',aOpen);
+$('#startAfterlight').addEventListener('click',aReset);$('#overlayStart').addEventListener('click',aReset);
+$('#exitAfterlight').addEventListener('click',()=>{aRunning=false;closeModal('afterlightModal')});
+$('#weaponMode').addEventListener('change',e=>{aWeapon=e.target.value;$('#weaponHud').textContent=aWeapon==='smg'?'VOLT SMG':'PHANTOM SNIPER'});
+$('#powerMode').addEventListener('change',e=>aPower=e.target.value);
+$('#jumpBtn').addEventListener('click',()=>aPlayerAction('jump'));$('#zipBtn').addEventListener('click',()=>aPlayerAction('zip'));$('#powerBtn').addEventListener('click',()=>aPlayerAction('power'));
+$('#fireBtn').addEventListener('pointerdown',e=>{e.preventDefault();aTouch.fire=true});['pointerup','pointerleave','pointercancel'].forEach(ev=>$('#fireBtn').addEventListener(ev,()=>aTouch.fire=false));
+function aBindMove(id,key){const b=$(id);b.addEventListener('pointerdown',e=>{e.preventDefault();aTouch[key]=true;b.setPointerCapture?.(e.pointerId)});['pointerup','pointercancel','pointerleave'].forEach(ev=>b.addEventListener(ev,()=>aTouch[key]=false))}
+aBindMove('#moveUp','up');aBindMove('#moveDown','down');aBindMove('#moveLeft','left');aBindMove('#moveRight','right');
+ACanvas.addEventListener('pointermove',e=>{const r=ACanvas.getBoundingClientRect();aAim={x:(e.clientX-r.left)*AW/r.width,y:(e.clientY-r.top)*AH/r.height}});
+ACanvas.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'){aKeys.fire=true}});
+ACanvas.addEventListener('pointerup',()=>aKeys.fire=false);ACanvas.addEventListener('pointerleave',()=>aKeys.fire=false);
+document.addEventListener('keydown',e=>{aKeys[e.key]=true;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' '].includes(e.key))e.preventDefault()});
+document.addEventListener('keyup',e=>aKeys[e.key]=false);
+function aStopMusic(){if(aMusicTimer)clearInterval(aMusicTimer);aMusicTimer=null;if(aMusic){aMusic.close();aMusic=null}aMusicOn=false;$('#musicBtn').textContent='♫ LO-FI: OFF'}
+function aStartMusic(){
+  if(aMusicOn){aStopMusic();return}
+  const Ctx=window.AudioContext||window.webkitAudioContext;if(!Ctx){toast('Audio is not supported in this browser');return}
+  aMusic=new Ctx();const ctx=aMusic;const master=ctx.createGain();master.gain.value=.18;master.connect(ctx.destination);
+  const bpm=74,beat=60/bpm,step=beat/2;let tick=0;
+  const chordSets=[[130.81,164.81,196,246.94],[110,130.81,164.81,196],[146.83,174.61,220,261.63],[98,123.47,146.83,185]];
+  function tone(freq,dur,type,gain,when,filter=1800){const osc=ctx.createOscillator(),g=ctx.createGain(),f=ctx.createBiquadFilter();osc.type=type;osc.frequency.value=freq;f.type='lowpass';f.frequency.value=filter;g.gain.setValueAtTime(.0001,when);g.gain.exponentialRampToValueAtTime(gain,when+.02);g.gain.exponentialRampToValueAtTime(.0001,when+dur);osc.connect(f);f.connect(g);g.connect(master);osc.start(when);osc.stop(when+dur+.03)}
+  function noise(when,dur,gain,cut){const n=ctx.createBufferSource(),buf=ctx.createBuffer(1,Math.floor(ctx.sampleRate*dur),ctx.sampleRate),d=buf.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;n.buffer=buf;const f=ctx.createBiquadFilter(),g=ctx.createGain();f.type='lowpass';f.frequency.value=cut;g.gain.setValueAtTime(gain,when);g.gain.exponentialRampToValueAtTime(.0001,when+dur);n.connect(f);f.connect(g);g.connect(master);n.start(when)}
+  function schedule(){const now=ctx.currentTime+.04;const beatNo=tick%8,bar=Math.floor(tick/8)%4;const chord=chordSets[bar];if(beatNo===0||beatNo===4){tone(55,.22,'sine',.65,now,120);noise(now,.12,.035,120)}if(beatNo===2||beatNo===6)noise(now,.11,.075,900);noise(now,.025,.018,6500);if(beatNo===0||beatNo===3||beatNo===5){const note=chord[(beatNo===0?0:beatNo===3?2:1)];tone(note,.75,'triangle',.11,now,900);tone(note*2,.5,'sine',.035,now+.02,1400)}if(beatNo===1||beatNo===5)tone(chord[3]*2,.18,'sine',.025,now,2200);tick++}
+  schedule();aMusicTimer=setInterval(schedule,step*1000);aMusicOn=true;$('#musicBtn').textContent='♫ LO-FI: ON';ctx.resume();
+}
+$('#musicBtn').addEventListener('click',aStartMusic);
+$$('[data-close]').forEach(b=>{if(b.dataset.close==='afterlightModal')b.addEventListener('click',()=>{aRunning=false;aStopMusic()})});
+
+
+// Lightweight NEXUS Arcade: plain canvas 2D, no libraries, no external assets.
+const arcadeCanvas=$('#arcadeCanvas'), arcadeCtx=arcadeCanvas.getContext('2d');
+let arcadeMode='dodge', arcadeRunning=false, arcadeScore=0, arcadeFrame=0, arcadeTimer=0;
+let playerX=330, hazards=[], target={x:360,y:200,r:27}, memorySeq=[], memoryInput=[], memoryBusy=false, memoryRound=0;
+let leftHeld=false,rightHeld=false,lastStamp=0,rafId=0;
+const W=720,H=420;
+function arcadeText(text,x,y,size=22,color='#e9edff',align='center'){arcadeCtx.fillStyle=color;arcadeCtx.font=`800 ${size}px Arial`;arcadeCtx.textAlign=align;arcadeCtx.fillText(text,x,y)}
+function arcadeBackground(){
+  arcadeCtx.fillStyle='#080d1c';arcadeCtx.fillRect(0,0,W,H);
+  arcadeCtx.strokeStyle='rgba(92,244,239,.10)';arcadeCtx.lineWidth=1;
+  for(let x=0;x<W;x+=40){arcadeCtx.beginPath();arcadeCtx.moveTo(x,0);arcadeCtx.lineTo(x,H);arcadeCtx.stroke()}
+  for(let y=0;y<H;y+=40){arcadeCtx.beginPath();arcadeCtx.moveTo(0,y);arcadeCtx.lineTo(W,y);arcadeCtx.stroke()}
+}
+function arcadeHud(status){$('#arcadeScore').textContent='SCORE '+arcadeScore;$('#arcadeStatus').textContent=status}
+function stopArcade(){arcadeRunning=false;if(rafId)cancelAnimationFrame(rafId);rafId=0;leftHeld=false;rightHeld=false}
+function openArcade(mode){
+  stopArcade();arcadeMode=mode;arcadeScore=0;arcadeFrame=0;arcadeTimer=0;hazards=[];memorySeq=[];memoryInput=[];memoryRound=0;memoryBusy=false;
+  $('#arcadeTitle').textContent=mode==='dodge'?'NEON DODGE':mode==='orbit'?'ORBIT BLAST':'CYBER SEQUENCE';
+  $('#dodgeControls').style.display=mode==='dodge'?'flex':'none';
+  $('#arcadeHelp').textContent=mode==='dodge'?'Use LEFT / RIGHT or keyboard arrows to dodge. Survive for a high score.':mode==='orbit'?'Tap the glowing core as quickly as you can. You have 20 seconds.':'Watch the tiles light up, then repeat the sequence by tapping them.';
+  arcadeHud('READY');arcadeBackground();
+  if(mode==='dodge')drawDodge();else if(mode==='orbit')drawOrbit();else drawMemory();
+  openModal('arcadeModal');
+}
+function drawDodge(){
+  arcadeBackground();
+  arcadeCtx.fillStyle='#5cf4ef';arcadeCtx.shadowColor='#5cf4ef';arcadeCtx.shadowBlur=18;
+  arcadeCtx.fillRect(playerX,H-66,58,38);arcadeCtx.shadowBlur=0;
+  arcadeCtx.fillStyle='#b9c2e9';arcadeCtx.fillRect(playerX+17,H-78,24,12);
+  hazards.forEach(o=>{arcadeCtx.fillStyle='#f45ab5';arcadeCtx.shadowColor='#f45ab5';arcadeCtx.shadowBlur=12;arcadeCtx.fillRect(o.x,o.y,o.w,o.h);arcadeCtx.shadowBlur=0});
+  arcadeText('DODGE THE SIGNALS',W/2,42,18,'#8f9abf');
+}
+function drawOrbit(){
+  arcadeBackground();
+  arcadeCtx.beginPath();arcadeCtx.arc(target.x,target.y,target.r+14,0,Math.PI*2);arcadeCtx.strokeStyle='rgba(168,140,255,.45)';arcadeCtx.lineWidth=3;arcadeCtx.stroke();
+  const grad=arcadeCtx.createRadialGradient(target.x-7,target.y-7,2,target.x,target.y,target.r);
+  grad.addColorStop(0,'#ffffff');grad.addColorStop(.35,'#5cf4ef');grad.addColorStop(1,'#8b70ff');
+  arcadeCtx.beginPath();arcadeCtx.arc(target.x,target.y,target.r,0,Math.PI*2);arcadeCtx.fillStyle=grad;arcadeCtx.shadowColor='#5cf4ef';arcadeCtx.shadowBlur=25;arcadeCtx.fill();arcadeCtx.shadowBlur=0;
+  arcadeText('LOCK ON / TAP THE CORE',W/2,42,18,'#a9b1d5');
+}
+function drawMemory(highlight=-1){
+  arcadeBackground();
+  const size=94,gap=16,startX=(W-(size*3+gap*2))/2,startY=55;
+  for(let i=0;i<9;i++){const x=startX+(i%3)*(size+gap),y=startY+Math.floor(i/3)*(size+gap);arcadeCtx.fillStyle=i===highlight?'#5cf4ef':'#19213a';arcadeCtx.strokeStyle=i===highlight?'#d8ffff':'#5b6489';arcadeCtx.lineWidth=2;arcadeCtx.beginPath();arcadeCtx.roundRect(x,y,size,size,12);arcadeCtx.fill();arcadeCtx.stroke();if(i===highlight){arcadeCtx.shadowColor='#5cf4ef';arcadeCtx.shadowBlur=22;arcadeCtx.stroke();arcadeCtx.shadowBlur=0}}
+  arcadeText(memoryBusy?'MEMORISE THE SEQUENCE':'REPEAT THE SEQUENCE',W/2,395,17,'#a9b1d5');
+}
+function endArcade(message){
+  stopArcade();arcadeHud('SESSION OVER');arcadeBackground();
+  arcadeText(message,W/2,180,30,'#5cf4ef');arcadeText('FINAL SCORE  '+arcadeScore,W/2,225,22,'#ffffff');arcadeText('TAP START / RESTART TO PLAY AGAIN',W/2,275,15,'#a9b1d5');
+}
+function tickDodge(){
+  arcadeFrame++;
+  if(leftHeld)playerX=Math.max(0,playerX-7);
+  if(rightHeld)playerX=Math.min(W-58,playerX+7);
+  if(arcadeFrame%34===0)hazards.push({x:Math.random()*(W-35),y:-30,w:24+Math.random()*24,h:25+Math.random()*22,s:3+Math.min(arcadeScore/150,4)});
+  hazards.forEach(o=>o.y+=o.s);hazards=hazards.filter(o=>o.y<H+40);
+  for(const o of hazards){if(playerX<o.x+o.w&&playerX+58>o.x&&H-66<o.y+o.h&&H-28>o.y){endArcade('SIGNAL LOST');return}}
+  if(arcadeFrame%12===0)arcadeScore++;
+  drawDodge();arcadeHud('SURVIVE');
+}
+function tickOrbit(){
+  arcadeTimer--;arcadeHud('TIME '+Math.ceil(arcadeTimer/30)+'s');
+  if(arcadeTimer<=0){endArcade('TIME EXPIRED');return}
+  drawOrbit();
+}
+function loopArcade(stamp){
+  if(!arcadeRunning)return;
+  if(stamp-lastStamp<33){rafId=requestAnimationFrame(loopArcade);return}
+  lastStamp=stamp;
+  if(arcadeMode==='dodge')tickDodge();else if(arcadeMode==='orbit')tickOrbit();
+  if(arcadeRunning)rafId=requestAnimationFrame(loopArcade);
+}
+function startArcade(){
+  stopArcade();arcadeRunning=true;arcadeScore=0;arcadeFrame=0;lastStamp=0;hazards=[];playerX=W/2-29;
+  if(arcadeMode==='orbit'){arcadeTimer=600;target={x:100+Math.random()*520,y:100+Math.random()*220,r:26};}
+  if(arcadeMode==='memory'){memoryRound=0;memorySeq=[];memoryInput=[];nextMemoryRound();return}
+  arcadeHud(arcadeMode==='orbit'?'20 SECONDS':'RUNNING');rafId=requestAnimationFrame(loopArcade);
+}
+function nextMemoryRound(){
+  memoryRound++;memorySeq.push(Math.floor(Math.random()*9));memoryInput=[];memoryBusy=true;arcadeHud('ROUND '+memoryRound);
+  let i=0;function flash(){if(!arcadeRunning)return;if(i>=memorySeq.length){memoryBusy=false;drawMemory();arcadeHud('YOUR TURN');return}drawMemory(memorySeq[i]);i++;setTimeout(flash,520)}
+  flash();
+}
+function memoryTap(index){
+  if(!arcadeRunning||memoryBusy)return;
+  memoryInput.push(index);drawMemory(index);setTimeout(()=>drawMemory(),130);
+  const pos=memoryInput.length-1;
+  if(memoryInput[pos]!==memorySeq[pos]){endArcade('SEQUENCE BROKEN');return}
+  if(memoryInput.length===memorySeq.length){arcadeScore+=memoryRound*10;arcadeHud('CORRECT');setTimeout(nextMemoryRound,550)}
+}
+function canvasPoint(e){const r=arcadeCanvas.getBoundingClientRect();return{x:(e.clientX-r.left)*W/r.width,y:(e.clientY-r.top)*H/r.height}}
+arcadeCanvas.addEventListener('pointerdown',e=>{
+  const p=canvasPoint(e);
+  if(arcadeMode==='orbit'&&arcadeRunning){if(Math.hypot(p.x-target.x,p.y-target.y)<=target.r+12){arcadeScore+=10;target={x:70+Math.random()*580,y:75+Math.random()*270,r:22+Math.random()*8};arcadeHud('HIT +10')}else arcadeHud('MISSED')}
+  else if(arcadeMode==='memory'&&arcadeRunning&&!memoryBusy){const size=94,gap=16,startX=(W-(size*3+gap*2))/2,startY=55;const col=Math.floor((p.x-startX)/(size+gap)),row=Math.floor((p.y-startY)/(size+gap));if(col>=0&&col<3&&row>=0&&row<3){const x=startX+col*(size+gap),y=startY+row*(size+gap);if(p.x<=x+size&&p.y<=y+size)memoryTap(row*3+col)}}
+});
+function bindHold(id,which){const b=$(id);b.addEventListener('pointerdown',e=>{e.preventDefault();if(which==='left')leftHeld=true;else rightHeld=true});['pointerup','pointerleave','pointercancel'].forEach(ev=>b.addEventListener(ev,()=>{if(which==='left')leftHeld=false;else rightHeld=false}))}
+bindHold('#moveLeft','left');bindHold('#moveRight','right');
+document.addEventListener('keydown',e=>{if(!arcadeRunning||arcadeMode!=='dodge')return;if(e.key==='ArrowLeft'||e.key.toLowerCase()==='a')leftHeld=true;if(e.key==='ArrowRight'||e.key.toLowerCase()==='d')rightHeld=true});
+document.addEventListener('keyup',e=>{if(e.key==='ArrowLeft'||e.key.toLowerCase()==='a')leftHeld=false;if(e.key==='ArrowRight'||e.key.toLowerCase()==='d')rightHeld=false});
+$$('[data-arcade]').forEach(b=>b.addEventListener('click',()=>openArcade(b.dataset.arcade)));
+$('#arcadeStart').addEventListener('click',startArcade);
+
+function updateGames(){const q=$('#gameSearch').value.trim().toLowerCase();let n=0;$$('.game').forEach(card=>{const ok=(activeFilter==='all'||card.dataset.category===activeFilter)&&card.dataset.name.toLowerCase().includes(q);card.hidden=!ok;if(ok)n++});$('#empty').style.display=n?'none':'block'}
+$$('.filter').forEach(b=>b.addEventListener('click',()=>{$$('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');activeFilter=b.dataset.filter;updateGames()}));$('#gameSearch').addEventListener('input',updateGames);
+function openModal(id){$('#'+id).classList.add('open')}function closeModal(id){$('#'+id).classList.remove('open')}
+$$('[data-close]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.close==='arcadeModal')stopArcade();closeModal(b.dataset.close)}));$$('.modalback').forEach(m=>m.addEventListener('click',e=>{if(e.target===m){if(m.id==='arcadeModal')stopArcade();if(m.id==='afterlightModal'){aRunning=false;aStopMusic()}m.classList.remove('open')}}));document.addEventListener('keydown',e=>{if(e.key==='Escape')$$('.modalback').forEach(m=>{if(m.id==='arcadeModal')stopArcade();if(m.id==='afterlightModal'){aRunning=false;aStopMusic()}m.classList.remove('open')})});
+$$('.details').forEach(b=>b.addEventListener('click',()=>{$('#gameTitle').textContent=b.dataset.title;$('#gameText').textContent=b.closest('.game').querySelector('.gameinfo p').textContent;openModal('gameModal')}));
+function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2300)}
+function loadProfile(){try{return localStorage.getItem('nexus_demo_name')||''}catch(e){return ''}}
+function showProfile(){const old=loadProfile();$('#playerName').value=old;openModal('profileModal')}
+$('#profileBtn').addEventListener('click',showProfile);$('#ctaProfile').addEventListener('click',showProfile);
+$('#saveProfile').addEventListener('click',()=>{const name=$('#playerName').value.trim();if(!name){toast('Enter a display name first.');return}try{localStorage.setItem('nexus_demo_name',name)}catch(e){}$('#profileBtn').textContent=name.toUpperCase();closeModal('profileModal');toast('Local player card initialised: '+name)});
+if(loadProfile())$('#profileBtn').textContent=loadProfile().toUpperCase();
+$$('.like').forEach(b=>b.addEventListener('click',()=>{const span=b.querySelector('span');const liked=b.classList.toggle('liked');span.textContent=Number(span.textContent)+(liked?1:-1);b.firstChild.textContent=liked?'♥ ':'♡ '}));
+$('#postBtn').addEventListener('click',()=>openModal('postModal'));$('#publishPost').addEventListener('click',()=>{const text=$('#postText').value.trim();if(!text){toast('Write something before posting.');return}const name=loadProfile()||'NewPlayer';const card=document.createElement('article');card.className='post';const head=document.createElement('div');head.className='posthead';const avatar=document.createElement('div');avatar.className='avatar';avatar.textContent=name.slice(0,2).toUpperCase();const meta=document.createElement('div');const bold=document.createElement('b');bold.textContent=name;const small=document.createElement('small');small.textContent='LOCAL PREVIEW · JUST NOW';meta.append(bold,small);head.append(avatar,meta);const p=document.createElement('p');p.textContent=text;const actions=document.createElement('div');actions.className='postactions';const tag=document.createElement('span');tag.className='tag';tag.textContent='LOCAL DRAFT';actions.append(tag);card.append(head,p,actions);$('.community').prepend(card);$('#postText').value='';closeModal('postModal');toast('Post added to this page preview.')});
+$('#menuBtn').addEventListener('click',()=>$('#navlinks').classList.toggle('open'));$$('.navlinks a').forEach(a=>a.addEventListener('click',()=>$('#navlinks').classList.remove('open')));
+$('#year').textContent=new Date().getFullYear();
+if('IntersectionObserver'in window){const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:.1});$$('section').forEach(s=>{s.classList.add('reveal');obs.observe(s)})}else $$('section').forEach(s=>s.classList.add('visible'));
+</script>
+</body></html>
