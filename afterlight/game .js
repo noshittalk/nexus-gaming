@@ -152,42 +152,4 @@ const fireBtn=document.querySelector('#touchFire');fireBtn.addEventListener('poi
 document.querySelector('#touchReload').addEventListener('pointerdown',e=>{e.preventDefault();reloadWeapon();});
 document.querySelector('#touchScope').addEventListener('pointerdown',e=>{e.preventDefault();if(currentWeapon==='sniper'){scopeOn=!scopeOn;camera.fov=scopeOn?38:78;camera.updateProjectionMatrix();document.body.classList.toggle('scoped',scopeOn);}});
 document.querySelectorAll('[data-weapon]').forEach(b=>b.addEventListener('pointerdown',e=>{e.preventDefault();setWeapon(b.dataset.weapon);}));
-document.addEventListener('keydown',e=>{if(e.code==='Digit1')setWeapon('smg');if(e.code==='Digit2')setWeapon('sniper');if(e.code==='Digit3')setWeapon('pistol');if(e.code==='Digit4')setWeapon('blade');if(e.code==='KeyR')reloadWeapon();});
-renderer.domElement.addEventListener('contextmenu',e=>e.preventDefault());renderer.domElement.addEventListener('pointerdown',e=>{if(!touchMode&&e.button===2&&currentWeapon==='sniper'){scopeOn=!scopeOn;camera.fov=scopeOn?38:78;camera.updateProjectionMatrix();document.body.classList.toggle('scoped',scopeOn);}if(!touchMode&&e.button===0&&document.querySelector('#startOverlay').classList.contains('hide')){triggerHeld=true;shoot();}});document.addEventListener('pointerup',()=>{triggerHeld=false;});
-const combatClock=new THREE.Clock();
-function combatTick(dt){if(reloading&&performance.now()/1000>=reloadUntil)finishReload();if(triggerHeld&&weaponDefs[currentWeapon].auto)shoot();updateBots(dt);}
-updateWeaponHud();scoreEl.textContent='0';
-
-function animate(){requestAnimationFrame(animate);const dt=Math.min(clock.getDelta(),.04);if(controls.isLocked||touchMode){move(dt);combatTick(dt);}else if(zipping){move(dt);}for(let i=0;i<rainCount;i++){rainPos[i*3+1]-=dt*24;if(rainPos[i*3+1]<0){rainPos[i*3+1]=35;rainPos[i*3]=(Math.random()-.5)*110;rainPos[i*3+2]=(Math.random()-.5)*110;}}rainGeo.attributes.position.needsUpdate=true;updateHud();if(toastTimer>0){toastTimer-=dt;if(toastTimer<=0)toast.classList.remove('show');}renderer.render(scene,camera);}
-const clock=new THREE.Clock();
-
-document.addEventListener('keydown',e=>{keys[e.code]=true;if(['Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.code))e.preventDefault();if(e.code==='Space'&&!e.repeat&&!zipping){if(grounded||jumps<2){vertical=grounded?8.7:7.8;grounded=false;jumps++;notify(jumps===2?'DOUBLE JUMP':'JUMP');}}if(e.code==='ControlLeft'||e.code==='ControlRight'){crouched=true;if(grounded){sliding=.68;const dir=new THREE.Vector3();camera.getWorldDirection(dir);dir.y=0;dir.normalize();velocity.addScaledVector(dir,9);}}if(e.code==='KeyC')crouched=true;if(e.code==='KeyE'&&!e.repeat)tryZip();if(e.code==='Escape'){zipping=null;}});
-document.addEventListener('keyup',e=>{keys[e.code]=false;if(e.code==='ControlLeft'||e.code==='ControlRight'||e.code==='KeyC')crouched=false;});
-document.addEventListener('mousemove',()=>{if(controls.isLocked&&zipping)zipping=null;});
-renderer.domElement.addEventListener('click',()=>{if(touchMode)return;if(!document.querySelector('#startOverlay').classList.contains('hide'))return;if(!document.querySelector('#helpPanel').hidden)return;if(!controls.isLocked&&!zipping)controls.lock();});
-controls.addEventListener('lock',()=>{});controls.addEventListener('unlock',()=>{});
-document.querySelector('#deployBtn').addEventListener('click',()=>{document.querySelector('#startOverlay').classList.add('hide');if(!touchMode)controls.lock();else notify('TOUCH CONTROLS ONLINE · SWIPE TO LOOK');});
-document.querySelector('#helpBtn').addEventListener('click',()=>{document.querySelector('#helpPanel').hidden=false;if(!touchMode)controls.unlock();});
-document.querySelector('#closeHelp').addEventListener('click',()=>document.querySelector('#helpPanel').hidden=true);
-// Virtual joystick: left thumb controls forward/back/strafe.
-const stickBase=document.querySelector('#stickBase'),stickKnob=document.querySelector('#stickKnob');
-let stickPointer=null;
-function setStick(e){const r=stickBase.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;let dx=e.clientX-cx,dy=e.clientY-cy;const max=43,len=Math.hypot(dx,dy)||1;if(len>max){dx=dx/len*max;dy=dy/len*max;}touchStick.x=dx/max;touchStick.y=dy/max;stickKnob.style.transform=`translate(${dx}px,${dy}px)`;}
-stickBase.addEventListener('pointerdown',e=>{e.preventDefault();stickPointer=e.pointerId;stickBase.setPointerCapture(e.pointerId);touchStick.active=true;setStick(e);});
-stickBase.addEventListener('pointermove',e=>{if(e.pointerId===stickPointer)setStick(e);});
-function releaseStick(e){if(e.pointerId!==stickPointer)return;stickPointer=null;touchStick.active=false;touchStick.x=touchStick.y=0;stickKnob.style.transform='translate(0,0)';}
-stickBase.addEventListener('pointerup',releaseStick);stickBase.addEventListener('pointercancel',releaseStick);
-// Right-side swipe look. Pointer lock is intentionally not used on phones.
-const lookArea=document.querySelector('#touchLook');
-lookArea.addEventListener('pointerdown',e=>{if(!touchMode)return;e.preventDefault();lookPointer=e.pointerId;lookLastX=e.clientX;lookLastY=e.clientY;lookArea.setPointerCapture(e.pointerId);});
-lookArea.addEventListener('pointermove',e=>{if(e.pointerId!==lookPointer)return;e.preventDefault();const dx=e.clientX-lookLastX,dy=e.clientY-lookLastY;lookLastX=e.clientX;lookLastY=e.clientY;camera.rotation.order='YXZ';camera.rotation.y-=dx*.0042;camera.rotation.x-=dy*.0035;camera.rotation.x=THREE.MathUtils.clamp(camera.rotation.x,-1.35,1.35);});
-function endLook(e){if(e.pointerId===lookPointer)lookPointer=null;}lookArea.addEventListener('pointerup',endLook);lookArea.addEventListener('pointercancel',endLook);
-function jump(){if(!zipping&&(grounded||jumps<2)){vertical=grounded?8.7:7.8;grounded=false;jumps++;notify(jumps===2?'DOUBLE JUMP':'JUMP');}}
-document.querySelector('#touchJump').addEventListener('pointerdown',e=>{e.preventDefault();jump();});
-document.querySelector('#touchSprint').addEventListener('pointerdown',e=>{e.preventDefault();e.currentTarget.classList.add('active');});
-function stopSprint(e){e.currentTarget.classList.remove('active');}document.querySelector('#touchSprint').addEventListener('pointerup',stopSprint);document.querySelector('#touchSprint').addEventListener('pointercancel',stopSprint);document.querySelector('#touchSprint').addEventListener('pointerleave',stopSprint);
-const crouchBtn=document.querySelector('#touchCrouch');crouchBtn.addEventListener('pointerdown',e=>{e.preventDefault();crouched=true;crouchBtn.classList.add('active');});function stopCrouch(){crouched=false;crouchBtn.classList.remove('active');}crouchBtn.addEventListener('pointerup',stopCrouch);crouchBtn.addEventListener('pointercancel',stopCrouch);crouchBtn.addEventListener('pointerleave',stopCrouch);
-document.querySelector('#touchSlide').addEventListener('pointerdown',e=>{e.preventDefault();if(grounded){sliding=.68;const dir=new THREE.Vector3();camera.getWorldDirection(dir);dir.y=0;dir.normalize();velocity.addScaledVector(dir,9);notify('SLIDE');}});
-document.querySelector('#touchZip').addEventListener('pointerdown',e=>{e.preventDefault();tryZip();});
-addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,1.7));});
-animate();
+document.addEventListener('keydown',e=>{if(e.code==='Digit1')setWeapon('smg');if(e.code==='Digit2')setWeapon('sniper');if(e.code==='Digit3')setWeapon('pistol');if(e.code==='Digit4')setWeapon('blade'
