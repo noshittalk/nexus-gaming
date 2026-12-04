@@ -27,3 +27,49 @@
   .help-panel{z-index:12;max-height:75dvh;overflow:auto}
 }
 @media (max-width:390px){.stick-wrap{left:8px;transform:scale(.88);transform-origin:bottom left}.touch-actions{right:5px;transform:scale(.9);transform-origin:bottom right}.bottom-left{bottom:180px}.bottom-right{bottom:180px}}
+
+/* Stage 1.5 + Stage 2 combat readability and mobile layout */
+.vignette{background:radial-gradient(ellipse at center,transparent 58%,#07101d22 100%),linear-gradient(180deg,#07101d10,transparent 22%,transparent 75%,#07101d38)}
+.combat-hud{min-width:210px;margin-bottom:12px;padding:9px 10px;background:#091525d9;border:1px solid #5cf4ef66;box-shadow:0 6px 24px #0005;backdrop-filter:blur(6px);text-align:left}
+.combat-hud>div:first-child{display:flex;justify-content:space-between;gap:12px;color:#c7d4ed;font-size:10px;letter-spacing:1px}
+.combat-hud>div:first-child b{color:var(--cyan);font-size:12px}
+.weapon-row{display:flex;gap:4px;margin-top:7px}
+.weapon-row button{flex:1;min-width:0;padding:5px 3px;border:1px solid #7485a455;background:#17243a;color:#c5d0e5;font:700 8px 'Space Grotesk';border-radius:3px}
+.weapon-row button.selected{border-color:var(--cyan);color:#07121b;background:#5cf4ef}
+.score-line{font-size:8px;letter-spacing:1.4px;color:#aab9d2;margin-top:7px}
+.score-line b{color:#fff}
+.kill-feed{position:absolute;z-index:5;right:20px;top:82px;display:flex;flex-direction:column;gap:5px;pointer-events:none}
+.kill-feed div{padding:7px 10px;background:#091525d9;border-left:2px solid var(--cyan);color:#eaffff;font-size:9px;letter-spacing:1px}
+.muzzle-flash{position:absolute;z-index:4;left:50%;top:50%;width:46px;height:46px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,#fff9 0,#5cf4ef55 28%,transparent 72%);opacity:0;pointer-events:none}
+.muzzle-flash.show{opacity:1}
+#touchFire{right:78px;top:0;width:70px;height:70px;background:#71334adf;border-color:#ff8bad;color:#fff;font-size:12px}
+#touchReload{right:82px;top:82px;width:60px;height:42px;border-radius:18px}
+#touchScope{right:5px;top:205px;width:66px;height:34px;border-radius:18px;border-color:#a88cff}
+.touch-actions{height:252px;width:164px}
+#touchZip{right:4px;top:157px;width:72px;height:32px}
+@media (pointer:coarse),(max-width:800px){
+ .combat-hud{position:absolute;right:8px;top:62px;min-width:158px;width:158px;padding:7px;margin:0}
+ .weapon-row{flex-wrap:wrap}.weapon-row button{flex:1 1 45%;font-size:8px;padding:5px 2px}
+ .score-line{font-size:7px}
+ .kill-feed{top:178px;right:8px;max-width:155px}
+ .bottom-right{bottom:198px;right:8px}
+ .zip-hint,.coords{display:none}
+ .bottom-left{bottom:190px}
+ .touch-actions{bottom:max(14px,env(safe-area-inset-bottom));right:8px}
+ .touch-look{top:55px;width:54%;}
+ .crosshair{width:16px;height:16px}
+ .crosshair i{top:7px}.crosshair b{left:7px}
+}
+@media(max-width:390px){.combat-hud{width:145px;min-width:145px}.kill-feed{top:168px}.touch-actions{transform:scale(.88);transform-origin:bottom right}.bottom-left{bottom:178px}}
+body.scoped .crosshair{transform:translate(-50%,-50%) scale(2.2)}
+@media (pointer:coarse),(max-width:800px){
+ .touch-actions{width:180px;height:260px}
+ #touchJump{right:4px;top:0;width:66px;height:66px}
+ #touchFire{right:82px;top:0;width:70px;height:70px}
+ #touchSprint{right:82px;top:78px;width:62px;height:62px}
+ #touchCrouch{right:4px;top:78px;width:62px;height:62px}
+ #touchReload{right:82px;top:148px;width:62px;height:38px}
+ #touchSlide{right:4px;top:150px;width:62px;height:62px}
+ #touchZip{right:4px;top:220px;width:66px;height:30px}
+ #touchScope{right:82px;top:200px;width:62px;height:34px}
+}
